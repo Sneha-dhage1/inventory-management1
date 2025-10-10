@@ -1,0 +1,34 @@
+
+# Inventory & Stock Management Project
+
+This repository contains both the **frontend (React)** and **backend (Spring Boot)** code.
+
+## Structure
+- `frontend/` → React (Vite + Tailwind) Todo App UI
+- `backend/` → Spring Boot (Maven) REST API
+
+## Run Locally
+
+### Backend
+```bash
+cd backend
+mvn spring-boot:run
+```
+App runs on: `http://localhost:8080`
+
+### Frontend
+```bash
+cd frontend
+npm install
+npm run dev
+```
+App runs on: `http://localhost:5173`
+
+## With Docker Compose
+You can also run backend + MySQL using:
+```bash
+cd backend
+docker-compose up --build
+```
+
+*(Optional: We can add a root-level docker-compose to run frontend + backend + DB all together.)*
